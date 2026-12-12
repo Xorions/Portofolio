@@ -1,6 +1,6 @@
 import { Suspense, lazy, useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Github, Menu, X, Code2, Layers3, Users, GraduationCap } from 'lucide-react'
+import { ArrowUpRight, Github, Linkedin, Mail, Menu, X, Code2, Layers3, Users, GraduationCap } from 'lucide-react'
 
 const Scene = lazy(() => import('./Scene'))
 
@@ -189,6 +189,8 @@ function App() {
           <div><span className="contact-overline">LET’S BUILD SOMETHING USEFUL</span><h2>Have an idea?<br /><span>Let’s talk.</span></h2><p>I'm interested in learning, collaborating, and building practical digital products.</p></div>
           <div className="contact-actions">
             <a href="https://github.com/Xorions" target="_blank" rel="noreferrer"><Github /> GitHub <ArrowUpRight /></a>
+            <a href="https://www.linkedin.com/in/rakha-daffa-22a167323/" target="_blank" rel="noreferrer"><Linkedin /> LinkedIn <ArrowUpRight /></a>
+            <a href="https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=rakhatama256@gmail.com" target="_blank" rel="noreferrer"><Mail /> Email <ArrowUpRight /></a>
           </div>
         </div>
         <footer><a className="brand" href="#home">RAKHA<span>.</span></a><span>DESIGNED & BUILT WITH CURIOSITY · 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
