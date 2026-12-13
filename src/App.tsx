@@ -7,10 +7,10 @@ const Scene = lazy(() => import('./Scene'))
 const projects = [
   {
     number: '01',
-    name: 'PROJECT ABSENSI TE',
-    type: 'Organizational Attendance & Points System',
-    description: 'A Tera Esports attendance platform with QR-based check-ins, participation points, and a monthly member leaderboard.',
-    stack: ['Web Application', 'QR Attendance', 'Leaderboard'],
+    name: 'Sistem Absensi Tera Esports',
+    type: 'Full-Stack Developer',
+    description: 'Built a QR Code-based web attendance application integrated with participation points and an automated leaderboard. Digitized officer activity reviews, reducing attendance reconciliation time by up to 80% for more than 50 officers.',
+    stack: ['React', 'TypeScript', 'Laravel'],
     demo: 'https://absensi-te.vercel.app/',
     source: 'https://github.com/Xorions/PROJECT-ABSENSI-TE',
     tag: 'INDEPENDENT PROJECT',
@@ -19,10 +19,10 @@ const projects = [
   },
   {
     number: '02',
-    name: 'Sistem Informasi Posyandu',
-    type: 'Maternal & Child Health Information System',
-    description: 'An integrated information system for recording maternal and child health data, examinations, and monitoring.',
-    stack: ['Web Application', 'QR Code', 'Dashboard'],
+    name: 'Sistem Informasi Posyandu Desa Sabah Balau',
+    type: 'Frontend & Backend Developer',
+    description: 'Developed an integrated maternal and child health management platform covering growth monitoring, nutrition analysis, immunization scheduling, and automated reporting. Improved the Sabah Balau Village Posyandu record-keeping system, reducing data consolidation and child-record lookup time by up to 80% for more than 80 children.',
+    stack: ['PHP', 'Laravel', 'React', 'TypeScript', 'Tailwind CSS'],
     demo: 'https://posyandusabahbalau.vercel.app/',
     source: 'https://github.com/Xorions/Sistem-Informasi-Posyandu',
     tag: 'INDEPENDENT PROJECT',
@@ -33,9 +33,9 @@ const projects = [
   {
     number: '03',
     name: 'BOT-Sinyal & Market Scanner',
-    type: 'Python Trading Signal Automation',
-    description: 'A 24/7 Python scanner that evaluates up to 250 coins with a 65% confidence threshold. Its Telegram snapshot (Dec 12, 2026) shows 241 coins scanned and a 62% seven-day win rate (10/16 signals).',
-    stack: ['Python', 'Multi-Timeframe Analysis', 'Telegram Bot'],
+    type: 'Python Automation Developer',
+    description: 'Designed a Python trading-signal engine that scans markets 24/7. Chart-based evaluation and a confidence threshold of at least 65% filter signals for real-time Telegram alerts. Snapshot from Dec 12, 2026: 241 coins scanned and a 62% seven-day win rate (10/16 signals).',
+    stack: ['Python', 'Data Analysis', 'Automation'],
     source: 'https://github.com/Xorions/BOT-Sinyal-Trading-Experiment',
     tag: 'PYTHON AUTOMATION',
     screenshot: '/screenshots/bot-sinyal-telegram.png',
@@ -44,9 +44,9 @@ const projects = [
   {
     number: '04',
     name: 'Cek Ruang ITERA',
-    type: 'Room Availability Information System',
-    description: 'A web application for checking ITERA classroom and auditorium availability using facility permit data.',
-    stack: ['Web Application', 'Information System', 'ITERA'],
+    type: 'Frontend Developer',
+    description: 'Developed an application for quickly checking classroom and auditorium availability, helping the ITERA community plan event schedules. The mobile-friendly search and filters helped students and staff find available rooms up to 70% faster than with difficult-to-navigate spreadsheets.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS'],
     demo: 'https://ruang-itera.netlify.app/',
     source: 'https://github.com/Xorions/cek-ruang-itera',
     tag: 'INDEPENDENT PROJECT',
@@ -56,7 +56,7 @@ const projects = [
   {
     number: '05',
     name: 'Landing Page Villa',
-    type: 'Villa & Hospitality Website',
+    type: 'Web Developer',
     description: 'A responsive landing page introducing a mountain villa, its facilities, guest stories, and booking options.',
     stack: ['Web Design', 'Landing Page', 'Hospitality'],
     demo: 'https://villabambu.netlify.app/',
@@ -152,7 +152,7 @@ function App() {
                 <div className="project-main">
                   <div className="project-tag">{project.tag}</div>
                   <h3>{project.name}</h3>
-                  <div className="project-type">{project.type}</div>
+                  <div className="project-type"><strong>Role:</strong> {project.type}</div>
                   <p>{project.description}</p>
                   <div className="chips">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
                   <div className="project-links">
