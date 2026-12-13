@@ -32,6 +32,17 @@ const projects = [
   },
   {
     number: '03',
+    name: 'BOT-Sinyal & Market Scanner',
+    type: 'Python Trading Signal Automation',
+    description: 'A 24/7 Python scanner that evaluates up to 250 coins with a 65% confidence threshold. Its Telegram snapshot (Dec 12, 2026) shows 241 coins scanned and a 62% seven-day win rate (10/16 signals).',
+    stack: ['Python', 'Multi-Timeframe Analysis', 'Telegram Bot'],
+    source: 'https://github.com/Xorions/BOT-Sinyal-Trading-Experiment',
+    tag: 'PYTHON AUTOMATION',
+    screenshot: '/screenshots/bot-sinyal-telegram.png',
+    screenshotAlt: 'Telegram market scanner report showing 241 coins scanned and a 62 percent seven-day win rate',
+  },
+  {
+    number: '04',
     name: 'Cek Ruang ITERA',
     type: 'Room Availability Information System',
     description: 'A web application for checking ITERA classroom and auditorium availability using facility permit data.',
@@ -43,7 +54,7 @@ const projects = [
     screenshotAlt: 'Ruang ITERA room availability homepage',
   },
   {
-    number: '04',
+    number: '05',
     name: 'Landing Page Villa',
     type: 'Villa & Hospitality Website',
     description: 'A responsive landing page introducing a mountain villa, its facilities, guest stories, and booking options.',
@@ -150,7 +161,7 @@ function App() {
                   </div>
                 </div>
                 <div className={`project-visual visual-${project.number}`}>
-                  <a className="project-screenshot" href={project.screenshot} target="_blank" rel="noreferrer" aria-label={`Open screenshot: ${project.screenshotAlt}`}>
+                  <a className={`project-screenshot ${project.number === '03' ? 'project-screenshot-contain' : ''}`} href={project.screenshot} target="_blank" rel="noreferrer" aria-label={`Open screenshot: ${project.screenshotAlt}`}>
                     <img src={project.screenshot} alt={project.screenshotAlt} loading="lazy" />
                   </a>
                   {project.screenshotExtra && <a className="project-screenshot-extra" href={project.screenshotExtra} target="_blank" rel="noreferrer" aria-label="Open Posyandu login screenshot"><img src={project.screenshotExtra} alt="Posyandu Terpadu login page" loading="lazy" /></a>}
